@@ -1,0 +1,43 @@
+RewriteEngine On    # Turn on the rewriting engine
+
+RewriteRule    ^dashboard/?$    index.php    [NC,L]
+RewriteRule    ^login/?$    login.php    [NC,L]
+RewriteRule    ^register/([A-Za-z0-9-]+)/?$    register.php?ref=$1    [NC,L]
+RewriteRule    ^logout/?$    logout.php    [NC,L]
+
+RewriteRule    ^profile/?$    profile.php    [NC,L]
+
+RewriteRule    ^createportfolio/?$    add-portfolio.php    [NC,L]
+RewriteRule    ^addbreed/?$    add-breed.php    [NC,L]
+RewriteRule    ^add-vaccination/?$    add-vaccination.php    [NC,L]
+RewriteRule    ^vaccination/?$    vaccination.php    [NC,L]
+
+RewriteRule    ^editgestation/([A-Za-z0-9-]+)/?$    editgestation.php?id=$1    [NC,L]
+RewriteRule    ^editbreed/([A-Za-z0-9-]+)/?$    editbreed.php?id=$1    [NC,L]
+
+RewriteRule    ^gestation/?$    gestation.php    [NC,L]
+RewriteRule    ^add-gestation/?$    add-gestation.php    [NC,L]
+
+RewriteRule    ^sections/?$    section-title.php    [NC,L]
+RewriteRule    ^breed/?$    breed.php    [NC,L]
+
+RewriteRule    ^settings/?$    site-settings.php    [NC,L]
+RewriteRule    ^social/?$    social-links.php    [NC,L]
+
+RewriteRule    ^why/?$    why-us.php    [NC,L]
+RewriteRule    ^profit/?$    profit.php    [NC,L]
+
+RewriteRule    ^addpig/?$    add-pig.php    [NC,L]
+RewriteRule    ^pig/?$    pig.php    [NC,L]
+
+RewriteRule    ^add-feed/?$    add-feed.php    [NC,L]
+RewriteRule    ^add-income/?$    add-income.php    [NC,L]
+RewriteRule    ^feed/?$    feed.php    [NC,L]
+RewriteRule    ^expenses/?$    expenses.php    [NC,L]
+RewriteRule    ^add-expenses/?$    add-expenses.php    [NC,L]
+RewriteRule    ^incomebd/?$    incomebd.php    [NC,L]
+RewriteRule    ^expensesbd/?$    expensesbd.php    [NC,L]
+RewriteRule    ^feedingbd/?$    feedingbd.php    [NC,L]
+
+RewriteRule    ^purchased-feed/?$    purchased-feed.php    [NC,L]
+RewriteRule    ^record-purchased-feed/?$    record-purchased-feed.php    [NC,L]

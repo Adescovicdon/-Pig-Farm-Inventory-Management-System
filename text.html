@@ -1,0 +1,40 @@
+  <html>
+  <head>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script type="text/javascript">
+      google.charts.load('current', {'packages':['corechart']});
+      google.charts.setOnLoadCallback(drawChart);
+
+      function drawChart() {
+        var data = google.visualization.arrayToDataTable([
+          ['Year', 'Income', 'Expenses', 'Profit', 'loss'],
+          //Total
+          ['',  700000,      2000000, 0, -1300000],
+          //list
+          ['',  700000,      261500, '', ''],
+          ['',  '',      400000, '', ''],
+          ['',  '',       200000, '', ''],
+          ['',  '',      400000, '', ''],
+          ['',  '',      720000, '', ''],
+          ['',  '',      5800, '', ''],
+          ['',  '',      6200, '', ''],
+          ['',  '',      6500, '', '']
+        ]);
+
+        var options = {
+          title: 'Company Performance',
+          curveType: 'function',
+          legend: { position: 'bottom' },
+          colors: ['blue', 'orange', 'Green', 'red']
+        };
+
+        var chart = new google.visualization.LineChart(document.getElementById('curve_chart'));
+
+        chart.draw(data, options);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="curve_chart" style="width: 900px; height: 500px"></div>
+  </body>
+</html>
